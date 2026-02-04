@@ -2,6 +2,7 @@ body{
     font-family: "Roboto", sans-serif;
     height: 100vh;
     margin: 0;
+    
 
 }
 
@@ -11,7 +12,7 @@ body{
     height: 450px;
 }
 
-h2,h1 {
+h2,h1,h3 {
     margin: 0;
 }
 h1{
@@ -75,4 +76,37 @@ ul {
     margin: auto;
     justify-content: center;
     align-items: center;
+}
+
+.information{
+    text-align: center;
+}
+
+.info_content{
+    display: flex;
+    gap: 52px;
+    justify-content: center;
+}
+
+.info{
+    width: 150px;
+}
+
+.box{
+    height: 150px;
+    width: 150px;
+    border-style: solid ;
+    border-radius: 10px;
+    border-color: #3882F6;
+}
+h3{
+    margin-top: 50px;
+    margin-bottom: 50px;
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+}
+
+.info > p{
+    color: darkgray;
 }
