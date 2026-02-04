@@ -1,9 +1,78 @@
 body{
     font-family: "Roboto", sans-serif;
     height: 100vh;
+    margin: 0;
+
 }
 
 .header{
     color: white;
     background-color: #1F2937;
+    height: 450px;
+}
+
+h2,h1 {
+    margin: 0;
+}
+h1{
+    font-size: 48px;
+    color: #f9faf8;
+    font-weight: 900;
+}
+h2{
+    font-size: 24px;
+    color: #f9faf8;
+}
+
+ul, a{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+li {
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+button{
+    color: white;
+    background-color: #3882F6;
+    border: none;
+    border-radius: 8px;
+    font-weight: 900;
+    padding: 5px 20px;
+    font-size: 16px;
+}
+
+.header{
+    display: flex;
+    flex-direction: column;
+    padding: 20px 250px;
+}
+
+.main_header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 100px;  
+}
+
+ul {
+    display: flex;
+    gap: 32px;
+}
+
+.hero_content{
+    display: flex;
+}
+
+.image_placeholder{
+    width: 400px;
+    height: 200px;
+    background-color: darkgray;
+    display: flex;
+    margin: auto;
+    justify-content: center;
+    align-items: center;
 }
