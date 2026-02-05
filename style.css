@@ -80,6 +80,7 @@ ul {
 
 .information{
     text-align: center;
+    height: 400px;
 }
 
 .info_content{
@@ -109,4 +110,74 @@ h3{
 
 .info > p{
     color: darkgray;
+}
+
+.inspirational_quote{
+    background-color: #E5E7EB;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.inspirational_quote > p{
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    margin: 0;
+}
+
+.sign{
+    display: flex;
+    width: 45%;
+    justify-content: end;
+    font-size: 20px;
+    margin: 0;
+    font-weight: 900;
+}
+
+.call_to_action{
+    margin: 0;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #E5E7EB;
+}
+
+.call_content{
+    background-color: #3882F6;
+    height: 100px;
+    width: 60%;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+
+}
+
+.call_text > p {
+    margin:0;
+}
+
+.its{
+   font-size: 22px; 
+   font-weight: 900;
+}
+
+.call_content > button{
+    border: solid #E5E7EB;
+    border-width: 2px;
+
+}
+
+.footer{
+    height: 100px;
+    background-color: #1F2937;
+    color: #E5E7EB;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
